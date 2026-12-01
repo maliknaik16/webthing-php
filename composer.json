@@ -15,7 +15,7 @@
   ],
   "autoload": {
     "psr-4": {
-      "WebThing\\": "src/"
+      "WebThing\\": "src/WebThing/"
     }
   },
   "config": {
@@ -25,9 +25,9 @@
     "php": ">=7.4",
     "cboden/ratchet": "^0.4.1",
     "ramsey/uuid": "^3.9.2",
-    "react/http": "^0.8.5",
+    "react/http": "^1.11.1",
     "justinrainbow/json-schema": "^5.2.9",
     "myclabs/deep-copy": "^1.9.4",
-    "malik/crimson": "^1.0.0"
+    "malik/crimson": "^1.1.0"
   }
 }
