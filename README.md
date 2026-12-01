@@ -14,7 +14,7 @@ Implementation of an HTTP [Web Thing](https://iot.mozilla.org/wot/). This librar
 The ``webthing`` can be installed using ``composer`` via the following command:
 
 ```bash
-composer require webthing/webthing:^0.0.1
+composer require webthing/webthing:^1.0.0
 ```
 
 # Running the Example
